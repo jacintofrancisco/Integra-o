@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-PT"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Carteira Digital - NZILA PLUS</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .chart-bar {
+            transition: height 0.3s ease;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white min-h-screen flex flex-col font-display">
+
+<nav class="sticky top-0 z-50 bg-background-light dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10 px-4 py-4 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary cursor-pointer">arrow_back_ios</span>
+<h1 class="text-lg font-bold tracking-tight">Carteira Digital</h1>
+</div>
+<button class="p-2 rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined">info</span>
+</button>
+</nav>
+<main class="flex-1 overflow-y-auto pb-24">
+<section class="p-4">
+<div class="relative overflow-hidden bg-primary rounded-xl p-6 shadow-xl shadow-primary/20 text-white">
+
+<div class="absolute top-0 right-0 w-32 h-32 bg-white/10 rounded-full -mr-16 -mt-16 blur-2xl"></div>
+<div class="absolute bottom-0 left-0 w-24 h-24 bg-black/10 rounded-full -ml-12 -mb-12 blur-xl"></div>
+<div class="relative z-10">
+<p class="text-white/80 text-sm font-medium mb-1">Saldo Total</p>
+<h2 class="text-4xl font-extrabold tracking-tight mb-6">$2,450.75</h2>
+<div class="flex items-center justify-between gap-4">
+<div class="flex-1">
+<p class="text-white/70 text-xs uppercase tracking-wider mb-1">Disponível para levantamento</p>
+<p class="text-lg font-semibold">$1,890.20</p>
+</div>
+<button class="bg-white text-primary px-6 py-2.5 rounded-lg font-bold text-sm shadow-lg active:scale-95 transition-transform">
+                            Levantar
+                        </button>
+</div>
+</div>
+</div>
+</section>
+
+<section class="px-4 mb-6">
+<div class="grid grid-cols-3 gap-3">
+<div class="bg-white dark:bg-primary/5 border border-primary/10 rounded-xl p-3 text-center">
+<span class="material-symbols-outlined text-primary mb-1">local_shipping</span>
+<p class="text-[10px] text-slate-500 dark:text-slate-400 uppercase font-bold">Trips</p>
+<p class="text-lg font-bold">42</p>
+</div>
+<div class="bg-white dark:bg-primary/5 border border-primary/10 rounded-xl p-3 text-center">
+<span class="material-symbols-outlined text-primary mb-1">schedule</span>
+<p class="text-[10px] text-slate-500 dark:text-slate-400 uppercase font-bold">Horas</p>
+<p class="text-lg font-bold">38.5</p>
+</div>
+<div class="bg-white dark:bg-primary/5 border border-primary/10 rounded-xl p-3 text-center">
+<span class="material-symbols-outlined text-primary mb-1 text-yellow-500">star</span>
+<p class="text-[10px] text-slate-500 dark:text-slate-400 uppercase font-bold">Avaliação</p>
+<p class="text-lg font-bold">4.95</p>
+</div>
+</div>
+</section>
+
+<section class="px-4 mb-8">
+<div class="bg-white dark:bg-primary/5 border border-primary/10 rounded-xl p-5">
+<div class="flex items-center justify-between mb-6">
+<h3 class="font-bold text-base">Desempenho Semanal</h3>
+<div class="flex bg-slate-100 dark:bg-background-dark p-1 rounded-lg">
+<button class="px-3 py-1 text-xs font-bold rounded-md bg-white dark:bg-primary text-primary dark:text-white shadow-sm">Weekly</button>
+<button class="px-3 py-1 text-xs font-bold text-slate-500 dark:text-slate-400">Diário</button>
+</div>
+</div>
+
+<div class="flex items-end justify-between h-32 gap-2 pt-2">
+<div class="flex flex-col items-center flex-1 gap-2">
+<div class="w-full bg-primary/20 dark:bg-primary/10 rounded-t-sm h-16"></div>
+<span class="text-[10px] font-medium text-slate-400">Mon</span>
+</div>
+<div class="flex flex-col items-center flex-1 gap-2">
+<div class="w-full bg-primary/20 dark:bg-primary/10 rounded-t-sm h-24"></div>
+<span class="text-[10px] font-medium text-slate-400">Tue</span>
+</div>
+<div class="flex flex-col items-center flex-1 gap-2">
+<div class="w-full bg-primary/20 dark:bg-primary/10 rounded-t-sm h-20"></div>
+<span class="text-[10px] font-medium text-slate-400">Wed</span>
+</div>
+<div class="flex flex-col items-center flex-1 gap-2">
+<div class="w-full bg-primary rounded-t-sm h-28 shadow-[0_-4px_10px_rgba(19,127,236,0.3)]"></div>
+<span class="text-[10px] font-bold text-primary">Thu</span>
+</div>
+<div class="flex flex-col items-center flex-1 gap-2">
+<div class="w-full bg-primary/20 dark:bg-primary/10 rounded-t-sm h-22"></div>
+<span class="text-[10px] font-medium text-slate-400">Fri</span>
+</div>
+<div class="flex flex-col items-center flex-1 gap-2">
+<div class="w-full bg-primary/20 dark:bg-primary/10 rounded-t-sm h-14"></div>
+<span class="text-[10px] font-medium text-slate-400">Sat</span>
+</div>
+<div class="flex flex-col items-center flex-1 gap-2">
+<div class="w-full bg-primary/20 dark:bg-primary/10 rounded-t-sm h-10"></div>
+<span class="text-[10px] font-medium text-slate-400">Sun</span>
+</div>
+</div>
+</div>
+</section>
+
+<section class="px-4">
+<div class="flex items-center justify-between mb-4">
+<h3 class="font-bold text-base">Transações Recentes</h3>
+<a class="text-primary text-xs font-bold" href="#">Ver Todas</a>
+</div>
+<div class="space-y-3">
+
+<div class="flex items-center justify-between p-4 bg-white dark:bg-primary/5 border border-primary/10 rounded-xl">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-green-500/10 text-green-500 flex items-center justify-center">
+<span class="material-symbols-outlined">local_shipping</span>
+</div>
+<div>
+<p class="font-bold text-sm">Entrega #NZ-9821</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">Hoje, 2:45 PM • 12.4 km</p>
+</div>
+</div>
+<p class="font-bold text-primary">+$42.50</p>
+</div>
+
+<div class="flex items-center justify-between p-4 bg-white dark:bg-primary/5 border border-primary/10 rounded-xl">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-green-500/10 text-green-500 flex items-center justify-center">
+<span class="material-symbols-outlined">local_shipping</span>
+</div>
+<div>
+<p class="font-bold text-sm">Entrega #NZ-9755</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">Ontem, 11:20 AM • 45.8 km</p>
+</div>
+</div>
+<p class="font-bold text-primary">+$118.20</p>
+</div>
+
+<div class="flex items-center justify-between p-4 bg-white dark:bg-primary/5 border border-primary/10 rounded-xl">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<div>
+<p class="font-bold text-sm">Pagamento Semanal</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">Oct 24, 2023 • Bank Transfer</p>
+</div>
+</div>
+<p class="font-bold text-slate-400">-$1,200.00</p>
+</div>
+<!-- Transaction Item 4 -->
+<div class="flex items-center justify-between p-4 bg-white dark:bg-primary/5 border border-primary/10 rounded-xl opacity-80">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-green-500/10 text-green-500 flex items-center justify-center">
+<span class="material-symbols-outlined">check_circle</span>
+</div>
+<div>
+<p class="font-bold text-sm">Entrega #NZ-9602</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">Oct 23, 2023 • 8.2 km</p>
+</div>
+</div>
+<p class="font-bold text-primary">+$28.00</p>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="fixed bottom-0 left-0 right-0 bg-white dark:bg-background-dark border-t border-primary/10 px-6 py-3 pb-8 flex items-center justify-between z-50">
+<a class="flex flex-col items-center gap-1 text-slate-400" href="clientedashoard.html">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-medium">Início</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="definirdetalheentrega.html">
+<span class="material-symbols-outlined">local_shipping</span>
+<span class="text-[10px] font-medium">Entregas</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="carteiradigital.html">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">account_balance_wallet</span>
+<span class="text-[10px] font-bold">Carteira</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="perfilmotorista.html">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-medium">Perfil</span>
+</a>
+</footer>
+</body></html>

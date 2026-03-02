@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html class="light" lang="pt"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>NZILA PLUS - Agendar Entrega</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#2563eb", // Professional Logistics Blue
+                        "background-light": "#f3f4f6",
+                        "background-dark": "#0f172a",
+                    },
+                    fontFamily: {
+                        display: ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "12px",
+                    },
+                },
+            },
+        };
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .ios-blur {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="fixed top-0 w-full z-50 bg-background-light/80 dark:bg-background-dark/80 ios-blur">
+<div class="flex justify-between items-center px-6 pt-3 pb-2 text-xs font-semibold">
+<span>9:41</span>
+<div class="flex items-center space-x-1.5">
+<span class="material-icons text-[14px]">signal_cellular_alt</span>
+<span class="material-icons text-[14px]">wifi</span>
+<span class="material-icons text-[14px]">battery_full</span>
+</div>
+</div>
+<header class="flex items-center px-4 py-3">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-white/50 dark:bg-slate-800/50 hover:bg-white dark:hover:bg-slate-800 transition-colors">
+<span class="material-icons text-slate-600 dark:text-slate-400">arrow_back_ios_new</span>
+</button>
+<h1 class="flex-1 text-center text-lg font-bold mr-10">Agendar Entrega</h1>
+</header>
+</div>
+<main class="pt-28 pb-32 px-5 space-y-6">
+<section class="bg-white dark:bg-slate-800 rounded-3xl p-5 shadow-sm border border-slate-200 dark:border-slate-700">
+<h2 class="text-xs font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-4">Detalhes da Rota</h2>
+<div class="relative space-y-4">
+<div class="absolute left-[11px] top-6 bottom-6 w-0.5 border-l-2 border-dashed border-slate-200 dark:border-slate-700"></div>
+<div class="flex items-start space-x-3 relative z-10">
+<div class="w-6 h-6 rounded-full bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center mt-1">
+<div class="w-2.5 h-2.5 rounded-full bg-primary"></div>
+</div>
+<div class="flex-1">
+<label class="block text-xs font-medium text-slate-500 dark:text-slate-400 mb-1">Ponto de recolha</label>
+<input class="w-full bg-transparent border-none p-0 text-sm font-semibold focus:ring-0 placeholder-slate-300 dark:placeholder-slate-600" placeholder="Insira o endereço de recolha" type="text" value="Port of Luanda, Terminal 1"/>
+</div>
+</div>
+<div class="flex items-start space-x-3 relative z-10">
+<div class="w-6 h-6 rounded-full bg-green-100 dark:bg-green-900/30 flex items-center justify-center mt-1">
+<span class="material-icons text-[16px] text-green-600">location_on</span>
+</div>
+<div class="flex-1">
+<label class="block text-xs font-medium text-slate-500 dark:text-slate-400 mb-1">Destino de entrega</label>
+<input class="w-full bg-transparent border-none p-0 text-sm font-semibold focus:ring-0 placeholder-slate-400 dark:placeholder-slate-500" placeholder="Para onde?" type="text"/>
+</div>
+</div>
+</div>
+</section>
+<section>
+<h2 class="text-xs font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-3 ml-1">Data e hora</h2>
+<div class="grid grid-cols-2 gap-3">
+<button class="bg-white dark:bg-slate-800 p-4 rounded-2xl flex items-center space-x-3 border border-slate-200 dark:border-slate-700 active:scale-95 transition-transform">
+<span class="material-icons text-primary">calendar_today</span>
+<div class="text-left">
+<p class="text-[10px] text-slate-500 dark:text-slate-400 font-medium">Data</p>
+<p class="text-sm font-bold">Oct 24, 2023</p>
+</div>
+</button>
+<button class="bg-white dark:bg-slate-800 p-4 rounded-2xl flex items-center space-x-3 border border-slate-200 dark:border-slate-700 active:scale-95 transition-transform">
+<span class="material-icons text-primary">schedule</span>
+<div class="text-left">
+<p class="text-[10px] text-slate-500 dark:text-slate-400 font-medium">Hora</p>
+<p class="text-sm font-bold">14:30 PM</p>
+</div>
+</button>
+</div>
+</section>
+<section>
+<div class="flex justify-between items-end mb-3 ml-1">
+<h2 class="text-xs font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">Tipo de transporte</h2>
+<span class="text-[10px] font-bold text-primary">Ver capacidade</span>
+</div>
+<div class="space-y-3">
+<label class="relative flex items-center bg-white dark:bg-slate-800 p-4 rounded-2xl border-2 border-primary cursor-pointer">
+<input checked="" class="hidden" name="transport" type="radio"/>
+<div class="w-12 h-12 bg-blue-50 dark:bg-blue-900/20 rounded-xl flex items-center justify-center mr-4">
+<span class="material-icons text-primary text-3xl">local_shipping</span>
+</div>
+<div class="flex-1">
+<p class="font-bold text-sm">Camião leve</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">Até 3.500 kg • Otimizado para urbano</p>
+</div>
+<div class="text-right">
+<p class="font-bold text-sm">AOA 15,200</p>
+<span class="material-icons text-primary text-xl">check_circle</span>
+</div>
+</label>
+<label class="relative flex items-center bg-white dark:bg-slate-800 p-4 rounded-2xl border border-slate-200 dark:border-slate-700 cursor-pointer opacity-70">
+<input class="hidden" name="transport" type="radio"/>
+<div class="w-12 h-12 bg-slate-100 dark:bg-slate-700 rounded-xl flex items-center justify-center mr-4">
+<span class="material-icons text-slate-500 dark:text-slate-400 text-3xl">delivery_dining</span>
+</div>
+<div class="flex-1">
+<p class="font-bold text-sm">Carrinha</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">Até 1.200 kg • Entrega rápida</p>
+</div>
+<div class="text-right">
+<p class="font-bold text-sm text-slate-700 dark:text-slate-300">AOA 8,500</p>
+</div>
+</label>
+<label class="relative flex items-center bg-white dark:bg-slate-800 p-4 rounded-2xl border border-slate-200 dark:border-slate-700 cursor-pointer opacity-70">
+<input class="hidden" name="transport" type="radio"/>
+<div class="w-12 h-12 bg-slate-100 dark:bg-slate-700 rounded-xl flex items-center justify-center mr-4">
+<span class="material-icons text-slate-500 dark:text-slate-400 text-3xl">motorcycle</span>
+</div>
+<div class="flex-1">
+<p class="font-bold text-sm">Motocicleta</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">Documentos e pequenas encomendas</p>
+</div>
+<div class="text-right">
+<p class="font-bold text-sm text-slate-700 dark:text-slate-300">AOA 3,200</p>
+</div>
+</label>
+</div>
+</section>
+<div class="bg-blue-50 dark:bg-blue-900/10 p-4 rounded-2xl border border-blue-100 dark:border-blue-900/30 flex items-start space-x-3">
+<span class="material-icons text-primary text-lg">info</span>
+<p class="text-xs text-blue-800 dark:text-blue-300 leading-relaxed">
+                Os preços são estimados e podem variar com base nas condições de tráfego e no tempo de carregamento. Entregas agendadas podem ser canceladas até 2 horas antes da recolha.
+            </p>
+</div>
+</main>
+<div class="fixed bottom-0 w-full bg-white/80 dark:bg-slate-900/80 ios-blur border-t border-slate-200 dark:border-slate-800 px-6 pt-4 pb-10">
+<div class="flex justify-between items-center mb-4">
+<div>
+<p class="text-[10px] text-slate-500 dark:text-slate-400 font-bold uppercase tracking-wider">Estimativa total</p>
+<p class="text-xl font-extrabold">AOA 15,200</p>
+</div>
+<div class="text-right">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-bold bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-400">
+<span class="w-1 h-1 rounded-full bg-green-500 mr-1"></span> OTIMIZADO
+                </span>
+</div>
+</div>
+<a href="controletemporeal.html">
+<button class="w-full bg-primary hover:bg-blue-700 text-white font-bold py-4 rounded-2xl shadow-lg shadow-blue-500/30 active:scale-[0.98] transition-all flex items-center justify-center space-x-2">
+<span class="material-icons">event_available</span>
+<span>Agendar Entrega</span>
+</button>
+</a>
+</div>
+<div class="fixed bottom-1.5 left-1/2 -translate-x-1/2 w-32 h-1.5 bg-slate-300 dark:bg-slate-700 rounded-full"></div>
+
+</body></html>

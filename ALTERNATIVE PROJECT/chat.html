@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html class="light" lang="pt-PT"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chat - NZILA PLUS</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#2563eb",
+              "background-light": "#f8fafc",
+              "background-dark": "#0f172a",
+            },
+            fontFamily: {
+              display: ["Inter", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "12px",
+            },
+          },
+        },
+      };
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; -webkit-tap-highlight-color: transparent; }
+        .ios-blur { backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+        .message-shadow { box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
+        .custom-scrollbar::-webkit-scrollbar { width: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 10px; }
+        .dark .custom-scrollbar::-webkit-scrollbar-thumb { background: #334155; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased overflow-hidden h-screen flex flex-col">
+<div class="h-12 w-full flex items-center justify-between px-6 bg-white/80 dark:bg-slate-900/80 ios-blur sticky top-0 z-50">
+<span class="text-sm font-semibold">9:41</span>
+<div class="flex items-center space-x-2">
+<span class="material-icons-round text-lg">signal_cellular_alt</span>
+<span class="material-icons-round text-lg">wifi</span>
+<span class="material-icons-round text-lg">battery_full</span>
+</div>
+</div>
+<header class="px-4 py-3 border-b border-slate-200 dark:border-slate-800 bg-white/90 dark:bg-slate-900/90 ios-blur flex items-center justify-between sticky top-12 z-40">
+<div class="flex items-center gap-3">
+<button class="p-1 -ml-1 text-primary hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors">
+<span class="material-icons-round text-3xl">chevron_left</span>
+</button>
+<div class="relative">
+<div class="w-10 h-10 rounded-full bg-slate-200 dark:bg-slate-700 flex items-center justify-center overflow-hidden">
+<img alt="Foto do Motorista" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5mTs5ekmUyZJNkSiZAl57vm843nuvzUYp4lYyYB9KkseXLBTV-FCmoy7wpu6ZVWlyeJ1D2UdgW37UotkQsk0OSu7bCvq0BdfndKsd_Y3pPaCCZjBntGI_3jJ7O1F-vVhmYKmDSgQ1IK9IwRjG0P8F9TMtnUNjLnvNMCP9xFZDQsRkTe4qFMd0DZTDeWXkgmj_ITmyb0tg5QgAT3y-YZ6i8_8WELz0b9O3O38nPReMWltuS44QjotzBsZ99LJh7xRqhu0KiaQ7ioY"/>
+</div>
+<div class="absolute bottom-0 right-0 w-3 h-3 bg-green-500 border-2 border-white dark:border-slate-900 rounded-full"></div>
+</div>
+<div>
+<h1 class="text-sm font-bold leading-tight">Ricardo Silva</h1>
+<p class="text-[11px] text-slate-500 dark:text-slate-400 flex items-center gap-1 uppercase tracking-wider font-semibold">
+<span class="text-primary">Motorista</span> • Encomenda #NZ-4921
+                </p>
+</div>
+</div>
+<div class="flex items-center gap-1">
+<button class="w-10 h-10 flex items-center justify-center text-primary hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full">
+<span class="material-icons-round">call</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center text-primary hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full">
+<span class="material-icons-round">info</span>
+</button>
+</div>
+</header>
+<main class="flex-1 overflow-y-auto px-4 py-6 flex flex-col gap-4 custom-scrollbar">
+<div class="flex justify-center my-2">
+<span class="px-3 py-1 bg-slate-200/50 dark:bg-slate-800/50 rounded-full text-[11px] font-bold text-slate-500 dark:text-slate-400 uppercase tracking-widest">Hoje</span>
+</div>
+<div class="flex flex-col items-start max-w-[85%]">
+<div class="bg-white dark:bg-slate-800 p-3 rounded-2xl rounded-bl-none message-shadow">
+<p class="text-sm leading-relaxed">Boa tarde! Já estou no local de recolha para carregar a mercadoria.</p>
+</div>
+<div class="flex items-center gap-1 mt-1 px-1">
+<span class="text-[10px] text-slate-400">14:20</span>
+</div>
+</div>
+<div class="flex flex-col items-start max-w-[85%]">
+<div class="bg-white dark:bg-slate-800 p-3 rounded-2xl rounded-bl-none message-shadow">
+<p class="text-sm leading-relaxed">Pode confirmar se o contacto do destinatário está correto? Tentei ligar mas deu sinal de desligado.</p>
+</div>
+<div class="flex items-center gap-1 mt-1 px-1">
+<span class="text-[10px] text-slate-400">14:21</span>
+</div>
+</div>
+<div class="flex flex-col items-end self-end max-w-[85%]">
+<div class="bg-primary text-white p-3 rounded-2xl rounded-br-none shadow-sm">
+<p class="text-sm leading-relaxed">Olá Ricardo! Sim, o número é +244 923 456 789. Vou confirmar se eles têm sinal por lá.</p>
+</div>
+<div class="flex items-center gap-1 mt-1 px-1">
+<span class="text-[10px] text-slate-400">14:25</span>
+<span class="material-icons-round text-[14px] text-primary">done_all</span>
+</div>
+</div>
+<div class="flex flex-col items-end self-end max-w-[85%]">
+<div class="bg-primary text-white p-3 rounded-2xl rounded-br-none shadow-sm">
+<p class="text-sm leading-relaxed">Já consegui falar. Eles estão prontos para receber. Pode seguir viagem assim que carregar.</p>
+</div>
+<div class="flex items-center gap-1 mt-1 px-1">
+<span class="text-[10px] text-slate-400">14:32</span>
+<span class="material-icons-round text-[14px] text-primary">done_all</span>
+</div>
+</div>
+<div class="flex justify-center my-4">
+<div class="flex items-center gap-2 bg-blue-50 dark:bg-blue-900/20 px-4 py-2 rounded-xl border border-blue-100 dark:border-blue-800/30">
+<span class="material-icons-round text-primary text-sm">local_shipping</span>
+<span class="text-[12px] font-medium text-blue-700 dark:text-blue-300">A mercadoria foi carregada. Viagem iniciada.</span>
+</div>
+</div>
+<div class="flex flex-col items-start max-w-[85%]">
+<div class="bg-white dark:bg-slate-800 p-3 rounded-2xl rounded-bl-none message-shadow">
+<p class="text-sm leading-relaxed">Recebido! Estou a caminho do destino agora. Tempo estimado: 25 minutos.</p>
+</div>
+<div class="flex items-center gap-1 mt-1 px-1">
+<span class="text-[10px] text-slate-400">14:35</span>
+</div>
+</div>
+<div class="h-2"></div>
+</main>
+<div class="p-4 pb-8 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800">
+<div class="flex items-end gap-2 max-w-4xl mx-auto">
+<button class="w-10 h-10 flex items-center justify-center text-slate-400 hover:text-primary transition-colors">
+<span class="material-icons-round">add_circle_outline</span>
+</button>
+<div class="flex-1 relative">
+<textarea class="w-full bg-slate-100 dark:bg-slate-800 border-none focus:ring-2 focus:ring-primary/20 rounded-[22px] px-4 py-2.5 text-sm resize-none custom-scrollbar min-h-[42px] max-h-32" placeholder="Escreva uma mensagem..." rows="1"></textarea>
+<button class="absolute right-2 bottom-1.5 w-7 h-7 flex items-center justify-center text-slate-400">
+<span class="material-icons-round text-xl">insert_emoticon</span>
+</button>
+</div>
+<button class="w-10 h-10 bg-primary text-white flex items-center justify-center rounded-full shadow-lg shadow-primary/30 active:scale-95 transition-transform">
+<span class="material-icons-round">send</span>
+</button>
+</div>
+<div class="mt-4 flex justify-center">
+<div class="w-32 h-1.5 bg-slate-300 dark:bg-slate-700 rounded-full"></div>
+</div>
+</div>
+<div class="fixed bottom-28 left-4 right-4 flex justify-center pointer-events-none">
+<div class="pointer-events-auto bg-white/95 dark:bg-slate-800/95 ios-blur shadow-2xl border border-slate-200 dark:border-slate-700 rounded-full px-4 py-2 flex items-center gap-6 animate-bounce transition-all duration-700">
+<a href="controletemporeal.html"><button class="flex items-center gap-2 text-xs font-bold text-slate-600 dark:text-slate-300">
+<span class="material-icons-round text-primary text-lg">location_on</span>
+                Ver Mapa
+            </button></a>
+<div class="w-[1px] h-4 bg-slate-300 dark:bg-slate-600"></div>
+<a href="clientedashoard.html"><button class="flex items-center gap-2 text-xs font-bold text-slate-600 dark:text-slate-300">
+<span class="material-icons-round text-primary text-lg">receipt_long</span>
+                Guia de Remessa
+            </button></a>
+</div>
+</div>
+<script>
+        
+        const textarea = document.querySelector('textarea');
+        textarea.addEventListener('input', function() {
+            this.style.height = 'auto';
+            this.style.height = (this.scrollHeight) + 'px';
+            if (this.scrollHeight > 128) {
+                this.style.overflowY = 'auto';
+            } else {
+                this.style.overflowY = 'hidden';
+            }
+        });
+        
+    </script>
+
+</body></html>
